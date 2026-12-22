@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+.swc/
+out/
+
+# Production build
+build/
+
+# Local settings, private keys and source archives
+.env
+.env.*
+!.env.example
+.envrc
+*.key
+*.p12
+*.pfx
+*.zip
+*.bak
+*.dump
+*.tar*
+scratch/
+.venv/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Uploads (local development only)
+uploads/
+
+# Testing
+coverage/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Misc
+*.pem
