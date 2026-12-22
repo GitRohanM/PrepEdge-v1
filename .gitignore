@@ -22,8 +22,24 @@ build/
 *.zip
 *.bak
 *.dump
+*.docx
+*.asd
+*.tmp
+*.rar
+*.7z
 *.tar*
-scratch/
+scratch/*
+!scratch/README.md
+!scratch/mock-interview-design/
+!scratch/diagrams.html
+!scratch/_local.cjs
+!scratch/activate_subscriptions.js
+!scratch/check-user.js
+!scratch/inspect-users.js
+!scratch/seed-slots.js
+!scratch/test-groq-resume.js
+!scratch/test-resume-analysis.js
+!scratch/test_db_conn.js
 .venv/
 
 # Debug logs

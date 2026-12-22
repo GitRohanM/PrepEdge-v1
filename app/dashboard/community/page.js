@@ -26,7 +26,7 @@ const leaderboard = [
   { name: 'Karthik Nair', points: 2840, rank: 1 },
   { name: 'Ananya Desai', points: 2650, rank: 2 },
   { name: 'Siddharth Rao', points: 2420, rank: 3 },
-  { name: 'Rohan Manav', points: 1890, rank: 4 },
+  { name: 'Demo Candidate', points: 1890, rank: 4 },
   { name: 'Meera Joshi', points: 1720, rank: 5 }
 ];
 
