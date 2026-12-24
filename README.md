@@ -37,7 +37,7 @@ The dashboard previews use demo data. Interviewers can set availability and mana
 - Read the [project overview](docs/PROJECT_SYNOPSIS.md), [architecture](docs/ARCHITECTURE.md) and [API guide](docs/api-documentation.md).
 - Trace [sign-in and role routing](docs/assets/screenshots/flowchart_1.png) or the [interview loop](docs/assets/screenshots/flowchart_2.png).
 - Explore the [use cases](docs/assets/screenshots/use_case_diagram.png), [data model](docs/assets/screenshots/er_diagram.png), [system context](docs/assets/screenshots/dfd_level_0.png) and [internal data flows](docs/assets/screenshots/dfd_level_1.png).
-- Try the [standalone interview UI prototype](scratch/mock-interview-design) or follow the [demo walkthrough](docs/demo-script.md).
+- Try the [standalone interview UI prototype](scratch/mock-interview-design).
 
 ## Run locally
 
